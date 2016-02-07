@@ -7,6 +7,7 @@
 
 # Community team
 Nobeldwarf - Media & Competitions
+Nicethunder - Community
 
 # Build Team
 Arcanemage - Architect
