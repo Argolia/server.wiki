@@ -6,8 +6,8 @@
 * M3luney
 
 # Community team
-Nobeldwarf - Media & Competitions
-Nicethunder - Community
+* Nobeldwarf - Media & Competitions
+* Nicethunder - Community
 
 # Build Team
-Arcanemage - Architect
+* Arcanemage - Architect
