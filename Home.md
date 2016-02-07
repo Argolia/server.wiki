@@ -4,6 +4,6 @@ Hey, welcome to our Community & Server wiki. Here you'll find information on the
 
 ## Pages
 * [[Rules]]
-* [[Navigation]]
+* [[Commands]]
 * [[Live Map]]
 * [[Magic Items]]
