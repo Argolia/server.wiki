@@ -7,3 +7,4 @@ Hey, welcome to our Community & Server wiki. Here you'll find information on the
 * [[Commands]]
 * [[Live Map]]
 * [[Magic Items]]
+* [[Staff List]]
