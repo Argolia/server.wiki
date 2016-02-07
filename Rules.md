@@ -1,9 +1,6 @@
 In our server, you will be expected to be a reasonable human being, and the rules below are guides in case you forget how. Admins may bend these rules in special cases at their discretion.
 
 (List is WIP, contributions welcomed)
-###1. No Swearing
-Harsh language is not allowed on our server. If you wish to swear, do it in real life or on another server.
-First offence: 1 Day
 ###2. Respect All Staff Members
 Staff members put large amounts of time into making the server a better place. Help us by assisting when we ask and by being polite.
 First offence: 0.5 Days
