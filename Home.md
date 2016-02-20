@@ -9,3 +9,4 @@ Hey, welcome to our Community & Server wiki. Here you'll find information on the
 * [[Magic Items]]
 * [[Staff List]]
 * [[Kingdoms]]
+* [[Vampires]]
