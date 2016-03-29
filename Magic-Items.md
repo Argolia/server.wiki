@@ -1,4 +1,4 @@
-Magic wands are some of the most powerful items in the game, and as such are very hard to craft. There are five different magical items that you can craft. All of them require ‘Nether Stars’, which you can obtain by killing the wither. Wands are permanent, and once crafted are bound to a player forever.
+Magic wands are some of the most powerful items in the game, and as such are very hard to craft. There are five different magical items that you can craft. All of them require ‘Nether Stars’, which you can obtain by killing the wither. Wands are permanent, and once crafted are bound to a player forever. You can view the official wiki here: [https://github.com/elBukkit/MagicPlugin/wiki](https://github.com/elBukkit/MagicPlugin/wiki)
 
 ###The Magic Wand
   
