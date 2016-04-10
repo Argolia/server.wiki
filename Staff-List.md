@@ -2,12 +2,16 @@
 * Hexacubist
 
 # Owner
-* Recoveryadvisor (formally known as KreepaKarma)
-* M3luney
+* Subbeh
 
-# Community team
-* Nobeldwarf - Media & Competitions
-* Nicethunder - Community
+# Admins
+* MaxxB123 (Lead Admin General)
+* RecoveryAdvisor (Lead Admin HR)
+* Blanchett 
 
-# Build Team
-* Arcanemage - Architect
+# Moderators
+* Galloran
+* pandaninja98
+
+# Helpers
+* ItsNotWorking
